@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy
+pyarrow
+pyyaml
+matplotlib
+statsforecast>=1.7
+mlforecast>=0.13
+lightgbm
+hierarchicalforecast>=1.0
+ollama
+# Foundation models (install on Colab GPU; they are large):
+# chronos-forecasting
+# timesfm[torch]

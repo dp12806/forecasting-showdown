@@ -1,0 +1,22 @@
+Segments:
+ segment
+intermittent     1050
+smooth            447
+short_history       3
+Name: count, dtype: int64 
+
+Window 0: train until 2016-02-28
+Window 1: train until 2016-03-27
+Window 2: train until 2016-04-24
+
+Leaderboard (SKU level, base models):
+segment             ALL  intermittent  short_history  smooth
+model                                                       
+AutoETS           0.863         1.233          1.154   0.700
+CrostonOptimized  0.906         1.307          1.005   0.731
+LightGBM          0.889         1.327          2.675   0.696
+SeasonalNaive     1.024         1.363          1.333   0.876
+TSB               0.892         1.250          1.148   0.735
+
+Done. See results/
+exit=0 seconds=472

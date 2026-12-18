@@ -1,0 +1,12 @@
+{
+  "picks": {
+    "intermittent": "SeasonalNaive",
+    "short_history": "LightGBM",
+    "smooth": "LightGBM"
+  },
+  "reasoning": {
+    "intermittent": "SeasonalNaive has the lowest WMAPE, but LightGBM is cheaper and has a similar bias.",
+    "short_history": "LightGBM has the lowest WMAPE, but is cheaper and has a similar bias.",
+    "smooth": "LightGBM has the lowest WMAPE, but is cheaper and has a similar bias."
+  }
+}

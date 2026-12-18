@@ -1,0 +1,25 @@
+# All settings in one place so every run is reproducible.
+data:
+  raw_dir: data/raw            # put M5 CSVs here (from Kaggle)
+  processed_dir: data/processed
+  store_id: CA_1
+  categories: [HOBBIES, HOUSEHOLD]   # pick 1-2 categories to keep it small
+  max_skus: 1500                     # cap for speed (null = all). Start 300, then 1500
+  last_n_days: 730                   # keep ~2 years of history
+
+eval:
+  horizon: 28          # forecast 28 days ahead (M5 standard)
+  n_windows: 3         # walk-forward windows
+  season_length: 7     # weekly seasonality
+
+segments:
+  intermittent_zero_share: 0.5   # >50% zero days = intermittent
+  short_history_days: 180        # first sale within last 180 days = short history
+
+models:
+  run_foundation: false          # set true on Colab GPU
+  chronos_model: amazon/chronos-bolt-small
+  timesfm_repo: google/timesfm-2.5-200m-pytorch   # timesfm 3.x package; 1.x API is gone
+
+agent:
+  ollama_model: qwen2.5:3b       # free, local. 3b because the laptop has < 16 GB RAM (7b otherwise)

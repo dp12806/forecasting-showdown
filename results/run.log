@@ -1,0 +1,28 @@
+Segments:
+ segment
+intermittent     1050
+smooth            447
+short_history       3
+Name: count, dtype: int64 
+
+Window 0: train until 2016-02-28
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights:  22%|##2       | 32/143 [00:00<00:00, 265.73it/s]Loading weights:  51%|#####1    | 73/143 [00:00<00:00, 300.50it/s]Loading weights:  72%|#######2  | 103/143 [00:00<00:00, 286.62it/s]Loading weights:  94%|#########3| 134/143 [00:00<00:00, 283.83it/s]Loading weights: 100%|##########| 143/143 [00:00<00:00, 304.30it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Window 1: train until 2016-03-27
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights:  13%|#2        | 18/143 [00:00<00:00, 165.25it/s]Loading weights:  24%|##4       | 35/143 [00:00<00:00, 130.45it/s]Loading weights: 100%|##########| 143/143 [00:00<00:00, 519.16it/s]
+Window 2: train until 2016-04-24
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights:  20%|#9        | 28/143 [00:00<00:00, 274.05it/s]Loading weights: 100%|##########| 143/143 [00:00<00:00, 863.05it/s]
+
+Leaderboard (SKU level, base models):
+segment             ALL  intermittent  short_history  smooth
+model                                                       
+AutoETS           0.863         1.233          1.154   0.700
+Chronos           0.776         0.995          0.999   0.679
+CrostonOptimized  0.906         1.307          1.005   0.731
+LightGBM          0.889         1.327          2.675   0.696
+SeasonalNaive     1.024         1.363          1.333   0.876
+TSB               0.892         1.250          1.148   0.735
+TimesFM           0.762         0.979          1.004   0.666
+
+Done. See results/
+exit=0 seconds=2012

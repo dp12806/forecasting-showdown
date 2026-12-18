@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+.env
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+kaggle.json

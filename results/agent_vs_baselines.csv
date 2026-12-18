@@ -1,0 +1,4 @@
+segment,n_series,agent_model,agent_wmape,best_single_model,best_single_wmape,oracle_model,oracle_wmape
+intermittent,1050,SeasonalNaive,1.362725614570005,TimesFM,0.97859366776783,TimesFM,0.97859366776783
+short_history,3,LightGBM,2.675312062020021,TimesFM,1.0041300235930573,Chronos,0.9989387546856964
+smooth,447,LightGBM,0.6964009197649342,TimesFM,0.6663886559622453,TimesFM,0.6663886559622453
